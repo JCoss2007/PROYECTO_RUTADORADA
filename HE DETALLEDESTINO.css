@@ -1,0 +1,54 @@
+/**/
+.section-Detalle {
+  padding: 62px 40px; /* para que no lo tape el menú fijo */
+  background-color: rgba(251, 245, 236, 1);
+  width: 100%;
+}
+
+.div-gral-Detalle {
+  display: flex;
+  justify-content: space-betweem;
+  align-items: center;
+  gap: 50px;
+  max-width: 100%;
+}
+
+.div-text-Detalle {
+  flex: 1;
+  width: 40%;
+}
+
+.div-text-Detalle h5 {
+  color: rgba(221, 180, 115, 1);
+  font-size: 14px;
+}
+
+.div-text-Detalle h2 {
+  color: rgba(21, 60, 34, 1);
+  font-size: 48px;
+  margin: 0;
+  line-height: 1.1;
+}
+.div-text-Detalle h3 {
+  color: rgba(221, 180, 115, 1);
+  font-size: 36px;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.div-text-Detalle p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.div-video-Detalle {
+  border-radius: 10px;
+  width: 40%;
+}
+
+.div-video-Detalle iframe {
+  border-radius: 10px;
+  width: 100%;
+  margin: 0;
+  /*padding: 3%;*/
+}
