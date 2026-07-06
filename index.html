@@ -1,112 +1,162 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>RUTA DORADA</title>
-    <link rel="stylesheet" href="HE CABECERA.css" />
+    <title>Login | Ruta Dorada</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="HE LOGIN.css" />
     <link rel="stylesheet" href="HE FOOTER.css" />
   </head>
-  <body>
-    <!-- Cabecera Logotipo  Menu Horizontal Y Vertical-->
-    <nav class="top-header">
-      <a href="index.html" class="logo">
-        <img height="" width="" src="img/LOGO.png" alt="logo" />
-      </a>
-      <!--Menú-->
-      <ul class="Menu-horizontal">
-        <li><a href="index.html"> Inicio</a></li>
-        <li><a href="DetalleDestino.html"> Destinos</a></li>
-        <li>
-          <a href=""> Tours</a>
-          <ul class="Menu-vertical">
-            <li><a href=""> Paquetes Costa</a></li>
-            <li><a href=""> Paquetes Sierra </a></li>
-            <li><a href=""> Paquetes Selva </a></li>
-          </ul>
-        </li>
-        <li><a href=""> Nosotros</a></li>
-        <li><a href="Contactanos.html"> Contactanos</a></li>
-      </ul>
-    </nav>
 
-    <!-- SECCIONES-->
-    <section class="section-Inicio">
-      <div class="div-gral-Inicio">
-        <div class="div-text-Inicio">
-          <h5>BIENVENIDO A HUARAL</h5>
-          <h2>Descubre Huaral,</h2>
-          <h3>vive experiencias inolvidables</h3>
-          <p>
-            Historia naturaleza y cultura te esperan en un destino único al
-            norte de Lima.
-          </p>
+  <body>
+    <!-- HEADER SIMPLE DEL LOGIN -->
+    <header class="login-header">
+      <a href="Login.html" class="login-logo">
+        <img src="img/LOGO.png" alt="Logo Ruta Dorada" />
+      </a>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="login-main">
+      <!-- LADO IZQUIERDO -->
+      <section class="login-imagen"></section>
+
+      <!-- LADO DERECHO -->
+      <section class="login-contenedor">
+        <div class="login-card">
+          <img src="img/LOGO.png" alt="Logo Ruta Dorada" class="logo-card" />
+
+          <h2>Bienvenido de vuelta</h2>
+
+          <form id="formLogin" class="form-login">
+            <!-- CORREO -->
+            <div class="campo-login">
+              <label for="correo">Correo electrónico</label>
+
+              <div class="input-con-icono">
+                <img src="icons/icono-mensajeoscuro.png" alt="Correo" />
+                <input
+                  type="email"
+                  id="correo"
+                  name="correo"
+                  placeholder="ejemplo@correo.com"
+                />
+              </div>
+            </div>
+
+            <!-- CONTRASEÑA -->
+            <div class="campo-login">
+              <label for="password">Contraseña</label>
+
+              <div class="input-con-icono">
+                <img src="icons/icono-candado.png" alt="Contraseña" />
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Ingrese su contraseña"
+                />
+              </div>
+            </div>
+
+            <div class="olvido">
+              <a href="#">¿Olvidaste tu contraseña?</a>
+            </div>
+
+            <p id="mensaje-error" class="mensaje-error"></p>
+
+            <button type="submit" class="btn-login">Ingresar</button>
+
+            <div class="separador">
+              <span></span>
+              <p>o</p>
+              <span></span>
+            </div>
+
+            <p class="crear-cuenta">
+              ¿No tienes una cuenta?
+              <a href="#">Crear cuenta</a>
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- LOGO Y DERECHOS -->
+        <div class="footer-brand">
+          <img
+            src="img/LOGO-BLANCO.png"
+            alt="Logo Ruta Dorada"
+            class="footer-logo"
+          />
+
+          <p>© 2026 Ruta Dorada. Todos los derechos reservados.</p>
         </div>
 
-        <div class="div-img-Inicio">
-          <h2></h2>
-          <img src="img/paisaje-inicio.png" alt="Paisaje" />
+        <!-- CONTACTO -->
+        <div class="footer-contacto">
+          <h4>Contáctanos</h4>
 
-          <p></p>
+          <div class="footer-item">
+            <img src="icons/icono-telefono.png" alt="Teléfono" />
+            <p>+51 987 432 123</p>
+          </div>
+
+          <div class="footer-item">
+            <img src="icons/icono-correo.png" alt="Correo" />
+            <p>info@rutadorada.com</p>
+          </div>
+
+          <div class="footer-item">
+            <img src="icons/icono-ubicacion.png" alt="Ubicación" />
+            <p>Huaral, Lima - Perú</p>
+          </div>
+        </div>
+
+        <!-- LEGAL -->
+        <div class="footer-links">
+          <h4>Legal</h4>
+
+          <a href="Documento/politicas de privacidad.pdf" target="_blank">
+            Política de Privacidad
+          </a>
+
+          <a href="Documento/terminos y condiciones.pdf" target="_blank">
+            Términos y Condiciones
+          </a>
+
+          <a href="Documento/Proteccion de Datos.pdf" target="_blank">
+            Protección de Datos
+          </a>
+        </div>
+
+        <!-- REDES -->
+        <div class="footer-social">
+          <h4>Síguenos</h4>
+
+          <div class="redes">
+            <a href="#" aria-label="Facebook">
+              <img src="icons/icono-facebook.png" alt="Facebook" />
+            </a>
+
+            <a href="#" aria-label="X">
+              <img src="icons/icono-x.png" alt="X" />
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <img src="icons/icono-instagram.png" alt="Instagram" />
+            </a>
+          </div>
         </div>
       </div>
-    </section>
-    <!-- PIE DE PAGINA -->
-    <section id="footer">
-      <footer class="footer">
-        <div class="footer-container">
-          <!-- Logo y nombre de sitio -->
-          <div class="footer-brand">
-            <img src="img/LOGO.png" alt="Logo" class="footer-logo" />
-            <p>Ruta Dorada</p>
-            <small>© 2026 Ruta Dorada. Todos los derechos reservados</small>
-          </div>
+    </footer>
 
-          <!-- Enlaces legales -->
-          <div class="footer-links">
-            <h4>Legal</h4>
-            <a href="/Documento/politicas de privacidad.pdf"
-              >Política de Privacidad</a
-            >
-            <!-- Dentro de href llama a un documento pdf con la poltica-->
-            <a href="/Documento/terminos y condiciones.pdf"
-              >Términos y Condiciones</a
-            >
-            <!-- Dentro de href llama a un documento pdf con los terminos y condiciones-->
-            <a href="/Documento/Proteccion de Datos.pdf">Protección de Datos</a>
-          </div>
-
-          <!-- Redes sociales con íconos personalizados -->
-          <div class="footer-social">
-            <h4>Síguenos</h4>
-            <a href="#"
-              ><img
-                src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
-                alt="Facebook"
-                class="social-icon"
-            /></a>
-            <a href="#"
-              ><img
-                src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
-                alt="Instagram"
-                class="social-icon"
-            /></a>
-            <a href="#"
-              ><img
-                src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
-                alt="LinkedIn"
-                class="social-icon"
-            /></a>
-            <a href="#"
-              ><img
-                src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
-                alt="Twitter"
-                class="social-icon"
-            /></a>
-          </div>
-        </div>
-      </footer>
-    </section>
+    <!-- JS -->
+    <script src="login.js"></script>
   </body>
 </html>

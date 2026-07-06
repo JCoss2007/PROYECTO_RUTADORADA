@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ruta Dorada</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="HE CABECERA.css" />
+    <link rel="stylesheet" href="HE FOOTER.css" />
+    <link rel="stylesheet" href="HE MENU-HAMBURGUESA.css" />
+  </head>
+
+  <body>
+    <!-- CABECERA -->
+    <header class="top-header">
+      <!-- LOGO -->
+      <a href="Inicio.html" class="logo">
+        <img src="img/LOGO.png" alt="Logo Ruta Dorada" />
+      </a>
+
+      <!-- BOTÓN HAMBURGUESA -->
+      <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+      <!-- MENÚ PRINCIPAL -->
+      <nav class="nav-menu">
+        <ul class="Menu-horizontal">
+          <li>
+            <a href="Inicio.html" class="activo">Inicio</a>
+          </li>
+
+          <li>
+            <a href="DetalleDestino.html">Destinos</a>
+          </li>
+
+          <li class="item-tours">
+            <a href="Inicio.html#tours">Tours ▾</a>
+
+            <ul class="Menu-vertical">
+              <li><a href="#">Paquetes Costa</a></li>
+              <li><a href="#">Paquetes Sierra</a></li>
+              <li><a href="#">Paquetes Full Day</a></li>
+            </ul>
+          </li>
+
+          <li>
+            <a href="Inicio.html#nosotros">Nosotros</a>
+          </li>
+
+          <li>
+            <a href="Contactanos.html">Contactanos</a>
+          </li>
+
+          <li>
+            <button class="btn-cerrar-sesion" onclick="cerrarSesion()">
+              Cerrar sesión
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+      <!-- SECCIÓN INICIO -->
+      <section class="section-Inicio" id="inicio">
+        <div class="div-gral-Inicio">
+          <div class="div-text-Inicio">
+            <h5>BIENVENIDO A HUARAL</h5>
+
+            <h1>Descubre Huaral,</h1>
+            <h2>vive experiencias inolvidables</h2>
+
+            <p>
+              Historia, naturaleza y cultura te esperan en un destino único al
+              norte de Lima.
+            </p>
+
+            <div class="botones-inicio">
+              <a href="#destinos" class="btn-principal">Explorar destinos</a>
+              <a href="#contactanos" class="btn-secundario">Agendar tour</a>
+            </div>
+          </div>
+
+          <div class="div-img-Inicio">
+            <img
+              src="img/paisaje-inicio.png"
+              alt="Paisaje turístico de Huaral"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- BENEFICIOS / TOURS -->
+      <section class="beneficios" id="tours">
+        <div class="card-beneficio">
+          <div class="icono">
+            <img src="icons/icono-tour.png" alt="Icono tours guiados" />
+          </div>
+
+          <div class="texto-beneficio">
+            <h3>Tours guiados</h3>
+            <p>Experiencias seguras y enriquecedoras.</p>
+          </div>
+        </div>
+
+        <div class="card-beneficio">
+          <div class="icono icono-dorado">
+            <img src="icons/icono-cultura.png" alt="Icono cultura local" />
+          </div>
+
+          <div class="texto-beneficio">
+            <h3>Cultura Local</h3>
+            <p>Conoce nuestra historia y tradiciones.</p>
+          </div>
+        </div>
+
+        <div class="card-beneficio">
+          <div class="icono">
+            <img src="icons/icono-naturaleza.png" alt="Icono naturaleza" />
+          </div>
+
+          <div class="texto-beneficio">
+            <h3>Naturaleza</h3>
+            <p>Paisajes únicos para disfrutar y conectar.</p>
+          </div>
+        </div>
+
+        <div class="card-beneficio">
+          <div class="icono icono-dorado">
+            <img
+              src="icons/icono-atencion.png"
+              alt="Icono atención personalizada"
+            />
+          </div>
+
+          <div class="texto-beneficio">
+            <h3>Atención personalizada</h3>
+            <p>Te acompañamos en cada paso de tu aventura.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- DESTINOS DESTACADOS -->
+      <section class="destinos" id="destinos">
+        <h2>Destinos destacados</h2>
+
+        <div class="contenedor-destinos">
+          <article class="card-destino">
+            <img src="img/castillo-chancay.png" alt="Castillo de Chancay" />
+
+            <div class="contenido-card">
+              <h3>Castillo de Chancay</h3>
+
+              <a href="#">
+                Ver más
+                <img src="icons/icono-flecha.png" alt="Flecha" />
+              </a>
+            </div>
+          </article>
+
+          <article class="card-destino">
+            <img src="img/hacienda-huando.png" alt="Hacienda Huando" />
+
+            <div class="contenido-card">
+              <h3>Hacienda Huando</h3>
+
+              <a href="#">
+                Ver más
+                <img src="icons/icono-flecha.png" alt="Flecha" />
+              </a>
+            </div>
+          </article>
+
+          <article class="card-destino">
+            <img src="img/lomas-lachay.png" alt="Lomas de Lachay" />
+
+            <div class="contenido-card">
+              <h3>Lomas de Lachay</h3>
+
+              <a href="#">
+                Ver más
+                <img src="icons/icono-flecha.png" alt="Flecha" />
+              </a>
+            </div>
+          </article>
+
+          <article class="card-destino">
+            <img src="img/rupac.png" alt="Rupac" />
+
+            <div class="contenido-card">
+              <h3>Rupac</h3>
+
+              <a href="#">
+                Ver más
+                <img src="icons/icono-flecha.png" alt="Flecha" />
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- LLAMADO A LA ACCIÓN -->
+      <section class="cta" id="contactanos">
+        <div class="cta-icono">
+          <img src="icons/icono-audifono.png" alt="Icono atención" />
+        </div>
+
+        <div class="cta-texto">
+          <h3>¿Listo para tu próxima aventura?</h3>
+          <p>
+            Contáctanos y diseñemos juntos una experiencia guiada inolvidable en
+            Huaral.
+          </p>
+        </div>
+
+        <a href="Contactanos.html" class="btn-contacto">Contáctanos</a>
+      </section>
+
+      <!-- SECCIÓN NOSOTROS -->
+      <section class="nosotros" id="nosotros">
+        <!-- Esta sección se puede completar después -->
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- LOGO Y DERECHOS -->
+        <div class="footer-brand">
+          <img
+            src="img/LOGO-BLANCO.png"
+            alt="Logo Ruta Dorada"
+            class="footer-logo"
+          />
+
+          <p>© 2026 Ruta Dorada. Todos los derechos reservados.</p>
+        </div>
+
+        <!-- CONTACTO -->
+        <div class="footer-contacto">
+          <h4>Contáctanos</h4>
+
+          <div class="footer-item">
+            <img src="icons/icono-telefono.png" alt="Teléfono" />
+            <p>+51 987 432 123</p>
+          </div>
+
+          <div class="footer-item">
+            <img src="icons/icono-correo.png" alt="Correo" />
+            <p>info@rutadorada.com</p>
+          </div>
+
+          <div class="footer-item">
+            <img src="icons/icono-ubicacion.png" alt="Ubicación" />
+            <p>Huaral, Lima - Perú</p>
+          </div>
+        </div>
+
+        <!-- LEGAL -->
+        <div class="footer-links">
+          <h4>Legal</h4>
+
+          <a href="Documento/politicas de privacidad.pdf" target="_blank">
+            Política de Privacidad
+          </a>
+
+          <a href="Documento/terminos y condiciones.pdf" target="_blank">
+            Términos y Condiciones
+          </a>
+
+          <a href="Documento/Proteccion de Datos.pdf" target="_blank">
+            Protección de Datos
+          </a>
+        </div>
+
+        <!-- REDES SOCIALES -->
+        <div class="footer-social">
+          <h4>Síguenos</h4>
+
+          <div class="redes">
+            <a href="#" aria-label="Facebook">
+              <img src="icons/icono-facebook.png" alt="Facebook" />
+            </a>
+
+            <a href="#" aria-label="X">
+              <img src="icons/icono-x.png" alt="X" />
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <img src="icons/icono-instagram.png" alt="Instagram" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPT PARA MENÚ HAMBURGUESA -->
+    <script src="menu-hamburguesa.js"></script>
+  </body>
+</html>

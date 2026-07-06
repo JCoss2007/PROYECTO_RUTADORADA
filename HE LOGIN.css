@@ -1,0 +1,356 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* ========================= */
+/* ESTILOS GENERALES */
+/* ========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  background-color: #fbf5ec;
+  color: #1b1b1b;
+}
+
+/* ========================= */
+/* HEADER LOGIN */
+/* ========================= */
+
+.login-header {
+  width: 100%;
+  height: 76px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 85px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.login-logo img {
+  width: 180px;
+  display: block;
+}
+
+/* ========================= */
+/* CONTENIDO LOGIN */
+/* ========================= */
+
+.login-main {
+  width: 100%;
+  min-height: 720px;
+  display: flex;
+}
+
+/* LADO IZQUIERDO */
+.login-imagen {
+  width: 42%;
+  background-image: linear-gradient(
+      rgba(251, 245, 236, 0.15),
+      rgba(251, 245, 236, 0.15)
+    ),
+    url("img/fondo-login.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-start;
+  padding: 120px 75px;
+}
+
+.login-texto-imagen h1 {
+  color: #123f24;
+  font-size: 34px;
+  line-height: 1.1;
+}
+
+.login-texto-imagen h2 {
+  color: #ddb473;
+  font-size: 29px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.linea-dorada {
+  width: 45px;
+  height: 3px;
+  background-color: #ddb473;
+  margin-bottom: 25px;
+}
+
+.login-texto-imagen p {
+  width: 330px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+  font-weight: 500;
+}
+
+/* LADO DERECHO */
+.login-contenedor {
+  width: 58%;
+  background-color: #fbf5ec;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 65px;
+}
+
+.login-card {
+  width: 520px;
+  background-color: #ffffff;
+  border: 2px solid #dddddd;
+  border-radius: 18px;
+  padding: 42px 46px;
+  text-align: center;
+}
+
+.logo-card {
+  width: 265px;
+  margin-bottom: 22px;
+}
+
+.login-card h2 {
+  color: #082f3d;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* ========================= */
+/* FORMULARIO */
+/* ========================= */
+
+.form-login {
+  text-align: left;
+}
+
+.campo-login {
+  margin-bottom: 22px;
+}
+
+.campo-login label {
+  display: block;
+  color: #555555;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.input-con-icono {
+  width: 100%;
+  height: 50px;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  gap: 12px;
+  background-color: #ffffff;
+}
+
+.input-con-icono img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.input-con-icono input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #333333;
+}
+
+.input-con-icono:focus-within {
+  border-color: #19766b;
+}
+
+/* ========================= */
+/* OPCIONES */
+/* ========================= */
+
+.olvido {
+  text-align: right;
+  margin-bottom: 18px;
+}
+
+.olvido a {
+  color: #19766b;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.mensaje-error {
+  color: #b00020;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 12px;
+  min-height: 18px;
+}
+
+/* BOTÓN */
+.btn-login {
+  width: 100%;
+  height: 50px;
+  background-color: #0f4f55;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-login:hover {
+  background-color: #123f24;
+}
+
+/* SEPARADOR */
+.separador {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 22px 0;
+}
+
+.separador span {
+  flex: 1;
+  height: 1px;
+  background-color: #cfcfcf;
+}
+
+.separador p {
+  color: #666666;
+  font-size: 14px;
+}
+
+/* CREAR CUENTA */
+.crear-cuenta {
+  text-align: center;
+  color: #555555;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.crear-cuenta a {
+  color: #19766b;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* ========================= */
+/* RESPONSIVE LOGIN */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .login-header {
+    height: 62px;
+    padding: 0 20px;
+    justify-content: flex-start;
+  }
+
+  .login-logo img {
+    width: 145px;
+  }
+
+  .login-main {
+    flex-direction: column;
+    min-height: auto;
+    background-color: #fbf5ec;
+  }
+
+  .login-imagen {
+    width: 100%;
+    min-height: 250px;
+    padding: 0;
+    background-image: linear-gradient(
+        rgba(251, 245, 236, 0.12),
+        rgba(251, 245, 236, 0.12)
+      ),
+      url("img/fondo-login.png");
+    background-size: cover;
+    background-position: center 78%;
+  }
+
+  .login-texto-imagen {
+    display: none;
+  }
+
+  .login-contenedor {
+    width: 100%;
+    padding: 0 24px 40px;
+    margin-top: -118px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+  }
+
+  .login-card {
+    width: 100%;
+    max-width: 330px;
+    padding: 30px 24px;
+    border-radius: 16px;
+    background-color: #ffffff;
+    border: 2px solid #dddddd;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+  }
+
+  .logo-card {
+    width: 190px;
+    margin-bottom: 18px;
+  }
+
+  .login-card h2 {
+    font-size: 22px;
+    margin-bottom: 24px;
+  }
+
+  .campo-login {
+    margin-bottom: 18px;
+  }
+
+  .campo-login label {
+    font-size: 13px;
+  }
+
+  .input-con-icono {
+    height: 46px;
+  }
+
+  .input-con-icono img {
+    width: 19px;
+    height: 19px;
+  }
+
+  .input-con-icono input {
+    font-size: 13px;
+  }
+
+  .olvido {
+    margin-bottom: 16px;
+  }
+
+  .olvido a {
+    font-size: 12px;
+  }
+
+  .btn-login {
+    height: 47px;
+    font-size: 16px;
+  }
+
+  .separador {
+    margin: 18px 0;
+  }
+
+  .crear-cuenta {
+    font-size: 13px;
+  }
+}

@@ -1,146 +1,324 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>CONTACTANOS</title>
+    <title>Contáctanos | Ruta Dorada</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="HE CABECERA.css" />
     <link rel="stylesheet" href="HE CONTACTANOS.css" />
     <link rel="stylesheet" href="HE FOOTER.css" />
-
-
+    <link rel="stylesheet" href="HE MENU-HAMBURGUESA.css" />
   </head>
-  <body>
-    <!-- Cabecera Logotipo  Menu Horizontal Y Vertical-->
-    <nav class="top-header">
-      <a href="index.html" class="logo">
-        <img height="" width="" src="img/LOGO.png" alt="logo" />
-      </a>
-      <!--Menú-->
-      <ul class="Menu-horizontal">
-        <li><a href="index.html"> Inicio</a></li>
-        <li><a href="DetalleDestino.html"> Destinos</a></li>
-        <li>
-          <a href=""> Tours</a>
-          <ul class="Menu-vertical">
-            <li><a href=""> Paquetes Costa</a></li>
-            <li><a href=""> Paquetes Sierra </a></li>
-            <li><a href=""> Paquetes Selva </a></li>
-          </ul>
-        </li>
-        <li><a href=""> Nosotros</a></li>
-        <li><a href="Contactanos.html"> Contactanos</a></li>
-      </ul>
-    </nav>
 
-    <!--SECCION FORMLARIO-->
-    <section class="Seccion-Formulario">
-      <div class="div-gral-form">
-        <form class="formulario">
-          <!--CAJA TEXTO: INPUT TEXT-->
-          <div class="campo">
-            <label for="Nombres">Nombres Completos:</label>
-            <input
-              type="text"
-              id="nombres"
-              name="nombres"
-              placeholder="Ingrese sus nombres"
-            />
-          </div>
-          <!--Lista desplegable: OPTION/SELECT-->
-          <div class="campo">
-            <label for="Paquetes"> Paquete de interes:</label>
-            <select id="Paquete" name="Paquete">
-              <option value="">seleccione un paquete</option>
-              <option value="P">Paquete Costa</option>
-              <option value="PSI">Paquete Sierra</option>
-              <option value="PSE">Paquete Selva</option>
-            </select>
-          </div>
-          <!--CHECKBOX-->
-          <div class="campo">
-            <label>Cosas de interes </label>
-            <ul class="lista-checkbox">
-              <li>
-                <label
-                  ><input type="checkbox" name="interes" value="Paisaje"> Paisaje</label>
-              </li>
-              <li>
-                <label
-                  ><input type="checkbox" name="interes" value="Comida"> Comida</label>
-              </li>
-              <li>
-                <label
-                  ><input type="checkbox" name="interes" value="Hospedaje">Hospedaje</label>
-              </li>
+  <body>
+    <!-- CABECERA -->
+    <header class="top-header">
+      <!-- LOGO -->
+      <a href="Inicio.html" class="logo">
+        <img src="img/LOGO.png" alt="Logo Ruta Dorada" />
+      </a>
+
+      <!-- BOTÓN HAMBURGUESA -->
+      <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+      <!-- MENÚ PRINCIPAL -->
+      <nav class="nav-menu">
+        <ul class="Menu-horizontal">
+          <li>
+            <a href="Inicio.html" class="activo">Inicio</a>
+          </li>
+
+          <li>
+            <a href="DetalleDestino.html">Destinos</a>
+          </li>
+
+          <li class="item-tours">
+            <a href="Inicio.html#tours">Tours ▾</a>
+
+            <ul class="Menu-vertical">
+              <li><a href="#">Paquetes Costa</a></li>
+              <li><a href="#">Paquetes Sierra</a></li>
+              <li><a href="#">Paquetes Full Day</a></li>
             </ul>
-          </div>
-          <!--RADIO BUTTOM-->
-          <div class="campo">
-            <label>Sexo:</label>
-            <ul class="lista-radio">
-                <li><label><input type="radio" name="sexo" value="Masculino"> Masculino</label></li>
-                <li><label><input type="radio" name="sexo" value="Femenino"> Femenino</label></li>
-                <li><label><input type="radio" name="sexo" value="Prefiero no decirlo">  Prefiero no decirlo</label></li>
-            </ul>
-        </form>
-      </div>
-    </section>
-        <!-- PIE DE PAGINA -->
-        <section id="footer">
-          <footer class="footer">
-            <div class="footer-container">
-              <!-- Logo y nombre de sitio -->
-              <div class="footer-brand">
-                <img src="img/LOGO.png" alt="Logo" class="footer-logo" />
-                <p>Ruta Dorada</p>
-                <small>© 2026 Ruta Dorada. Todos los derechos reservados</small>
-              </div>
-    
-              <!-- Enlaces legales -->
-              <div class="footer-links">
-                <h4>Legal</h4>
-                <a href="/Documento/politicas de privacidad.pdf"
-                  >Política de Privacidad</a
-                >
-                <!-- Dentro de href llama a un documento pdf con la poltica-->
-                <a href="/Documento/terminos y condiciones.pdf"
-                  >Términos y Condiciones</a
-                >
-                <!-- Dentro de href llama a un documento pdf con los terminos y condiciones-->
-                <a href="/Documento/Proteccion de Datos.pdf">Protección de Datos</a>
-              </div>
-    
-              <!-- Redes sociales con íconos personalizados -->
-              <div class="footer-social">
-                <h4>Síguenos</h4>
-                <a href="#"
-                  ><img
-                    src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
-                    alt="Facebook"
-                    class="social-icon"
-                /></a>
-                <a href="#"
-                  ><img
-                    src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
-                    alt="Instagram"
-                    class="social-icon"
-                /></a>
-                <a href="#"
-                  ><img
-                    src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
-                    alt="LinkedIn"
-                    class="social-icon"
-                /></a>
-                <a href="#"
-                  ><img
-                    src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
-                    alt="Twitter"
-                    class="social-icon"
-                /></a>
+          </li>
+
+          <li>
+            <a href="Inicio.html#nosotros">Nosotros</a>
+          </li>
+
+          <li>
+            <a href="Contactanos.html">Contactanos</a>
+          </li>
+
+          <li>
+            <button class="btn-cerrar-sesion" onclick="cerrarSesion()">
+              Cerrar sesión
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+      <!-- ENCABEZADO DE CONTACTO -->
+      <section class="contacto-hero">
+        <div class="contacto-hero-texto">
+          <h5>PLANIFICA TU VIAJE</h5>
+          <h1>Contáctanos</h1>
+          <p>
+            Cuéntanos qué experiencia buscas y te ayudaremos a organizar una
+            aventura inolvidable en Huaral.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECCIÓN FORMULARIO -->
+      <section class="Seccion-Formulario">
+        <div class="contacto-contenido">
+          <!-- INFORMACIÓN DE CONTACTO -->
+          <div class="contacto-info">
+            <h2>Hablemos de tu próxima aventura</h2>
+
+            <p>
+              Completa el formulario y nuestro equipo se comunicará contigo para
+              brindarte información sobre destinos, paquetes y tours guiados.
+            </p>
+
+            <div class="info-item">
+              <img src="icons/icono-telefono.png" alt="Teléfono" />
+              <div>
+                <h4>Teléfono</h4>
+                <p>+51 987 432 123</p>
               </div>
             </div>
-          </footer>
+
+            <div class="info-item">
+              <img src="icons/icono-correo.png" alt="Correo" />
+              <div>
+                <h4>Correo</h4>
+                <p>info@rutadorada.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <img src="icons/icono-ubicacion.png" alt="Ubicación" />
+              <div>
+                <h4>Ubicación</h4>
+                <p>Huaral, Lima - Perú</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FORMULARIO -->
+          <div class="div-gral-form">
+            <form class="formulario">
+              <h2>Envíanos tu consulta</h2>
+
+              <!-- CAJA TEXTO: NOMBRES -->
+              <div class="campo">
+                <label for="nombres">Nombres completos:</label>
+                <input
+                  type="text"
+                  id="nombres"
+                  name="nombres"
+                  placeholder="Ingrese sus nombres"
+                />
+              </div>
+
+              <!-- CAJA TEXTO: CORREO -->
+              <div class="campo">
+                <label for="correo">Correo electrónico:</label>
+                <input
+                  type="email"
+                  id="correo"
+                  name="correo"
+                  placeholder="Ingrese su correo"
+                />
+              </div>
+
+              <!-- CAJA TEXTO: TELÉFONO -->
+              <div class="campo">
+                <label for="telefono">Teléfono:</label>
+                <input
+                  type="text"
+                  id="telefono"
+                  name="telefono"
+                  placeholder="Ingrese su número de contacto"
+                />
+              </div>
+
+              <!-- LISTA DESPLEGABLE -->
+              <div class="campo">
+                <label for="paquete">Paquete de interés:</label>
+
+                <select id="paquete" name="paquete">
+                  <option value="">Seleccione un paquete</option>
+                  <option value="costa">Paquete Costa</option>
+                  <option value="sierra">Paquete Sierra</option>
+                  <option value="fullday">Paquete Full Day</option>
+                  <option value="personalizado">Tour personalizado</option>
+                </select>
+              </div>
+
+              <!-- CHECKBOX -->
+              <div class="campo">
+                <label>Cosas de interés:</label>
+
+                <ul class="lista-checkbox">
+                  <li>
+                    <label>
+                      <input type="checkbox" name="interes" value="paisaje" />
+                      Paisajes naturales
+                    </label>
+                  </li>
+
+                  <li>
+                    <label>
+                      <input type="checkbox" name="interes" value="comida" />
+                      Gastronomía local
+                    </label>
+                  </li>
+
+                  <li>
+                    <label>
+                      <input type="checkbox" name="interes" value="cultura" />
+                      Cultura e historia
+                    </label>
+                  </li>
+
+                  <li>
+                    <label>
+                      <input type="checkbox" name="interes" value="hospedaje" />
+                      Hospedaje
+                    </label>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- RADIO BUTTON -->
+              <div class="campo">
+                <label>Tipo de atención:</label>
+
+                <ul class="lista-radio">
+                  <li>
+                    <label>
+                      <input type="radio" name="atencion" value="individual" />
+                      Viaje individual
+                    </label>
+                  </li>
+
+                  <li>
+                    <label>
+                      <input type="radio" name="atencion" value="pareja" />
+                      Viaje en pareja
+                    </label>
+                  </li>
+
+                  <li>
+                    <label>
+                      <input type="radio" name="atencion" value="grupo" />
+                      Viaje grupal
+                    </label>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- MENSAJE -->
+              <div class="campo">
+                <label for="mensaje">Mensaje:</label>
+
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  rows="5"
+                  placeholder="Cuéntanos qué destino o experiencia te interesa"
+                ></textarea>
+              </div>
+
+              <!-- BOTÓN -->
+              <button type="submit" class="btn-enviar">Enviar consulta</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- LOGO Y DERECHOS -->
+        <div class="footer-brand">
+          <img
+            src="img/LOGO-BLANCO.png"
+            alt="Logo Ruta Dorada"
+            class="footer-logo"
+          />
+
+          <p>© 2026 Ruta Dorada. Todos los derechos reservados.</p>
+        </div>
+
+        <!-- CONTACTO -->
+        <div class="footer-contacto">
+          <h4>Contáctanos</h4>
+
+          <div class="footer-item">
+            <img src="icons/icono-telefono.png" alt="Teléfono" />
+            <p>+51 987 432 123</p>
+          </div>
+
+          <div class="footer-item">
+            <img src="icons/icono-correo.png" alt="Correo" />
+            <p>info@rutadorada.com</p>
+          </div>
+
+          <div class="footer-item">
+            <img src="icons/icono-ubicacion.png" alt="Ubicación" />
+            <p>Huaral, Lima - Perú</p>
+          </div>
+        </div>
+
+        <!-- LEGAL -->
+        <div class="footer-links">
+          <h4>Legal</h4>
+
+          <a href="Documento/politicas de privacidad.pdf" target="_blank">
+            Política de Privacidad
+          </a>
+
+          <a href="Documento/terminos y condiciones.pdf" target="_blank">
+            Términos y Condiciones
+          </a>
+
+          <a href="Documento/Proteccion de Datos.pdf" target="_blank">
+            Protección de Datos
+          </a>
+        </div>
+
+        <!-- REDES SOCIALES -->
+        <div class="footer-social">
+          <h4>Síguenos</h4>
+
+          <div class="redes">
+            <a href="#" aria-label="Facebook">
+              <img src="icons/icono-facebook.png" alt="Facebook" />
+            </a>
+
+            <a href="#" aria-label="X">
+              <img src="icons/icono-x.png" alt="X" />
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <img src="icons/icono-instagram.png" alt="Instagram" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPT PARA MENÚ HAMBURGUESA -->
+    <script src="menu-hamburguesa.js"></script>
   </body>
 </html>

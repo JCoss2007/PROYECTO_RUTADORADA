@@ -1,95 +1,522 @@
-body {
+/* ========================= */
+/* ESTILOS GENERALES */
+/* ========================= */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+* {
   margin: 0;
-  padding-top: 5px;
+  padding: 0;
+  box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #1b1b1b;
+}
+
+/* ========================= */
+/* CABECERA */
+/* ========================= */
+
 .top-header {
-  position: fixed;
-  top: 0;
-  left: 0;
-  background-color: white;
   width: 100%;
-  z-index: 100;
+  height: 72px;
+  background-color: #ffffff;
   display: flex;
   align-items: center;
-  justify-content: space-betweem;
-  padding: 0 20px;
-  box-sizing: border-box;
-  border-bottom: 1px solid #e0e0e0;
-  height: 70px;
+  justify-content: space-between;
+  padding: 0 85px;
+  border-bottom: 1px solid #eeeeee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo img {
+  width: 165px;
+  display: block;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
 }
 
 .Menu-horizontal {
   list-style: none;
   display: flex;
-  justify-content: space-around;
-  max-width: 1200px;
+  align-items: center;
+  gap: 62px;
+}
+
+.Menu-horizontal li {
+  position: relative;
 }
 
 .Menu-horizontal li a {
-  display: block;
-  padding: 15px 100px;
-  color: black;
   text-decoration: none;
+  color: #222222;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s ease;
 }
 
+/* Efecto al pasar el mouse */
 .Menu-horizontal li a:hover {
-  color: red;
+  color: #123f24;
 }
+
+/* Enlace seleccionado */
+.Menu-horizontal li a.activo {
+  color: #123f24;
+  font-weight: bold;
+}
+
+.btn-cerrar-sesion {
+  background-color: #123f24;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-cerrar-sesion:hover {
+  background-color: #0c2f1a;
+}
+
+/* ========================= */
+/* MENÚ VERTICAL DE TOURS */
+/* ========================= */
+
+.item-tours {
+  position: relative;
+}
+
 .Menu-vertical {
   list-style: none;
-  padding: 0;
   position: absolute;
+  top: 100%;
+  left: -25px;
+  width: 220px;
+  background-color: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
   display: none;
-  width: 200px;
-  background-color: white;
+  padding: 10px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  z-index: 200;
 }
-.Menu-horizontal li:hover .Menu-vertical {
+
+.Menu-vertical li {
+  width: 100%;
+}
+
+.Menu-vertical li a {
+  display: block;
+  padding: 13px 20px;
+  font-size: 14px;
+  color: #222222;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.Menu-vertical li a:hover {
+  background-color: #fbf5ec;
+  color: #123f24;
+  font-weight: bold;
+  padding-left: 25px;
+}
+
+/* Mantiene abierto el menú cuando pasas del texto Tours al submenú */
+.item-tours:hover .Menu-vertical {
   display: block;
 }
-/**/
+/* ========================= */
+/* SECCIÓN INICIO */
+/* ========================= */
+
 .section-Inicio {
-  padding: 62px 40px; /* para que no lo tape el menú fijo */
-  background-color: rgba(251, 245, 236, 1);
+  background-color: #fbf5ec;
   width: 100%;
 }
 
 .div-gral-Inicio {
+  width: 100%;
+  min-height: 340px;
   display: flex;
-  justify-content: space-betweem;
   align-items: center;
-  gap: 50px;
-  max-width: 100%;
+  justify-content: space-between;
+  padding-left: 85px;
 }
 
 .div-text-Inicio {
-  flex: 1;
+  width: 48%;
 }
 
 .div-text-Inicio h5 {
-  color: rgba(221, 180, 115, 1);
-  font-size: 14px;
+  color: #ddb473;
+  font-size: 15px;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.div-text-Inicio h1 {
+  color: #153c22;
+  font-size: 48px;
+  line-height: 1.1;
+  margin-bottom: 4px;
 }
 
 .div-text-Inicio h2 {
-  color: rgba(21, 60, 34, 1);
-  font-size: 48px;
-  margin: 0;
-  line-height: 1.1;
-}
-.div-text-Inicio h3 {
-  color: rgba(221, 180, 115, 1);
+  color: #ddb473;
   font-size: 36px;
-  margin: 0;
   line-height: 1.1;
+  margin-bottom: 24px;
 }
 
 .div-text-Inicio p {
-  font-size: 16px;
+  width: 500px;
+  max-width: 100%;
+  font-size: 17px;
   line-height: 1.5;
+  margin-bottom: 32px;
+  color: #333333;
 }
 
+.botones-inicio {
+  display: flex;
+  gap: 45px;
+}
+
+.btn-principal,
+.btn-secundario {
+  width: 210px;
+  height: 48px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.btn-principal {
+  background-color: #123f24;
+  color: #ffffff;
+}
+
+.btn-principal:hover {
+  background-color: #0c2f1a;
+}
+
+.btn-secundario {
+  background-color: transparent;
+  color: #123f24;
+  border: 3px solid #123f24;
+}
+
+.btn-secundario:hover {
+  background-color: #123f24;
+  color: #ffffff;
+}
+
+/* Imagen con curva simple */
 .div-img-Inicio {
-  border-radius: 10px;
-  width: 42%;
+  width: 50%;
+  height: 340px;
+  overflow: hidden;
+  border-radius: 160px 0 0 160px;
+}
+
+.div-img-Inicio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ========================= */
+/* BENEFICIOS */
+/* ========================= */
+
+.beneficios {
+  width: 100%;
+  padding: 38px 85px 25px;
+  display: flex;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.card-beneficio {
+  width: 270px;
+  min-height: 95px;
+  border: 1px solid #dddddd;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 20px;
+  background-color: #ffffff;
+}
+
+.icono {
+  width: 50px;
+  height: 50px;
+  background-color: #e8f5ec;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icono-dorado {
+  background-color: #fff0cf;
+}
+
+.icono img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.texto-beneficio h3 {
+  color: #123f24;
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.texto-beneficio p {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #333333;
+}
+
+/* ========================= */
+/* DESTINOS DESTACADOS */
+/* ========================= */
+
+.destinos {
+  padding: 0 85px 30px;
+}
+
+.destinos h2 {
+  text-align: center;
+  color: #19766b;
+  font-size: 30px;
+  margin-bottom: 28px;
+}
+
+.contenedor-destinos {
+  display: flex;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.card-destino {
+  width: 270px;
+  height: 205px;
+  border: 1px solid #dddddd;
+  border-radius: 9px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.card-destino img {
+  width: 100%;
+  height: 98px;
+  object-fit: cover;
+  display: block;
+}
+
+.contenido-card {
+  padding: 18px 16px;
+}
+
+.contenido-card h3 {
+  color: #123f24;
+  font-size: 17px;
+  margin-bottom: 23px;
+}
+
+.contenido-card a {
+  text-decoration: none;
+  color: #19766b;
+  font-size: 13px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contenido-card a:hover {
+  color: #123f24;
+}
+
+.contenido-card a img {
+  width: 13px;
+  height: 13px;
+  object-fit: contain;
+}
+
+/* ========================= */
+/* LLAMADO A LA ACCIÓN */
+/* ========================= */
+
+.cta {
+  margin: 0 85px 30px;
+  min-height: 82px;
+  background-color: #fbf5ec;
+  border: 1px solid #ded8cf;
+  display: flex;
+  align-items: center;
+  padding: 18px 42px;
+  gap: 24px;
+}
+
+.cta-icono {
+  width: 50px;
+  height: 50px;
+  background-color: #fff0cf;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cta-icono img {
+  width: 27px;
+  height: 27px;
+  object-fit: contain;
+}
+
+.cta-texto {
+  flex: 1;
+}
+
+.cta-texto h3 {
+  color: #19766b;
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.cta-texto p {
+  font-size: 14px;
+  color: #333333;
+}
+
+.btn-contacto {
+  width: 170px;
+  height: 48px;
+  background-color: #123f24;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.btn-contacto:hover {
+  background-color: #0c2f1a;
+}
+
+/* ========================= */
+/* SECCIÓN NOSOTROS VACÍA */
+/* ========================= */
+
+.nosotros {
+  height: 1px;
+}
+
+/* ========================= */
+/* RESPONSIVE DEL CONTENIDO */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .div-gral-Inicio {
+    flex-direction: column;
+    padding: 35px 24px 0;
+    gap: 28px;
+  }
+
+  .div-text-Inicio {
+    width: 100%;
+  }
+
+  .div-text-Inicio h1 {
+    font-size: 36px;
+  }
+
+  .div-text-Inicio h2 {
+    font-size: 28px;
+  }
+
+  .div-text-Inicio p {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .botones-inicio {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .btn-principal,
+  .btn-secundario {
+    width: 100%;
+  }
+
+  .div-img-Inicio {
+    width: 100%;
+    height: 260px;
+    border-radius: 90px 0 0 90px;
+  }
+
+  .beneficios {
+    padding: 30px 24px;
+    flex-direction: column;
+  }
+
+  .card-beneficio {
+    width: 100%;
+  }
+
+  .destinos {
+    padding: 0 24px 30px;
+  }
+
+  .contenedor-destinos {
+    flex-direction: column;
+  }
+
+  .card-destino {
+    width: 100%;
+    height: auto;
+  }
+
+  .card-destino img {
+    height: 160px;
+  }
+
+  .cta {
+    margin: 0 24px 30px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn-contacto {
+    width: 100%;
+  }
 }

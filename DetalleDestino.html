@@ -1,137 +1,284 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>DETALLE DESTINO</title>
+    <title>Destinos | Ruta Dorada</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="HE CABECERA.css" />
     <link rel="stylesheet" href="HE DETALLEDESTINO.css" />
     <link rel="stylesheet" href="HE FOOTER.css" />
-
+    <link rel="stylesheet" href="HE MENU-HAMBURGUESA.css" />
   </head>
-  <body>
-    <!-- Cabecera Logotipo  Menu Horizontal Y Vertical-->
-    <nav class="top-header">
-      <a href="index.html" class="logo">
-        <img height="" width="" src="img/LOGO.png" alt="logo" />
-      </a>
-      <!--Menú-->
-      <ul class="Menu-horizontal">
-        <li><a href="index.html"> Inicio</a></li>
-        <li><a href="DetalleDestino.html"> Destinos</a></li>
-        <li>
-          <a href=""> Tours</a>
-          <ul class="Menu-vertical">
-            <li><a href=""> Paquetes Costa</a></li>
-            <li><a href=""> Paquetes Sierra </a></li>
-            <li><a href=""> Paquetes Selva </a></li>
-          </ul>
-        </li>
-        <li><a href=""> Nosotros</a></li>
-        <li><a href="Contactanos.html"> Contactanos</a></li>
-      </ul>
-    </nav>
 
-    <!-- SECCIONES-->
-    <section class="section-Detalle">
-      <div class="div-gral-Detalle">
-        <div class="div-text-Detalle">
-          <h5>DETALLE DEL DESTINO</h5>
-          <h2>CASTILLO DE CHANCAY</h2>
+  <body>
+    <!-- CABECERA -->
+    <header class="top-header">
+      <a href="Inicio.html" class="logo">
+        <img src="img/LOGO.png" alt="Logo Ruta Dorada" />
+      </a>
+
+      <!-- BOTÓN HAMBURGUESA -->
+      <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+      <!-- MENÚ PRINCIPAL -->
+      <nav class="nav-menu">
+        <ul class="Menu-horizontal">
+          <li>
+            <a href="Inicio.html" class="activo">Inicio</a>
+          </li>
+
+          <li>
+            <a href="DetalleDestino.html">Destinos</a>
+          </li>
+
+          <li class="item-tours">
+            <a href="Inicio.html#tours">Tours ▾</a>
+
+            <ul class="Menu-vertical">
+              <li><a href="#">Paquetes Costa</a></li>
+              <li><a href="#">Paquetes Sierra</a></li>
+              <li><a href="#">Paquetes Full Day</a></li>
+            </ul>
+          </li>
+
+          <li>
+            <a href="Inicio.html#nosotros">Nosotros</a>
+          </li>
+
+          <li>
+            <a href="Contactanos.html">Contactanos</a>
+          </li>
+
+          <li>
+            <button class="btn-cerrar-sesion" onclick="cerrarSesion()">
+              Cerrar sesión
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- SECCIÓN DESTINO DESTACADO CON VIDEO -->
+      <section class="section-Detalle">
+        <div class="div-gral-Detalle">
+          <div class="div-text-Detalle">
+            <h5>DESTINOS DE HUARAL</h5>
+            <h1>Explora lugares únicos</h1>
+            <h2>y vive una experiencia inolvidable</h2>
+
+            <p>
+              Huaral cuenta con destinos llenos de historia, naturaleza y
+              cultura. Desde construcciones emblemáticas hasta paisajes
+              naturales, cada lugar ofrece una experiencia distinta para quienes
+              buscan salir de la rutina y descubrir nuevos espacios cerca de
+              Lima.
+            </p>
+
+            <p>
+              Uno de los atractivos más representativos es el Castillo de
+              Chancay, un destino ideal para visitar en familia, tomar
+              fotografías y conocer más sobre la historia turística del norte
+              chico.
+            </p>
+
+            <a href="#lista-destinos" class="btn-ver-destinos">
+              Ver destinos
+            </a>
+          </div>
+
+          <div class="div-video-Detalle">
+            <iframe
+              src="https://www.youtube.com/embed/hf0K16KKlMw?si=yx4WT7Q89aGkUQdM"
+              title="Video turístico de Huaral"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUSCADOR -->
+      <section class="seccion-buscador">
+        <div class="buscador-texto">
+          <h2>Encuentra tu próximo destino</h2>
           <p>
-            El Castillo de Chancay es uno de los destinos más representativos de
-            la provincia de Huaral. Su imponente arquitectura, inspirada en un
-            estilo medieval, lo convierte en un lugar ideal para quienes buscan
-            historia, cultura y una experiencia diferente cerca de Lima.
-          </p>
-          <p>
-            Al recorrer sus ambientes, los visitantes pueden disfrutar de
-            pasadizos, balcones, salones, miradores y espacios decorados que
-            transportan a otra época. Además, el castillo ofrece una vista
-            privilegiada hacia el mar, lo que lo hace perfecto para tomar
-            fotografías, pasear en familia o vivir un momento especial durante
-            el viaje.
-          </p>
-          <p>
-            Este destino combina tradición, entretenimiento y belleza
-            arquitectónica, siendo una parada obligatoria para quienes desean
-            conocer más sobre los atractivos turísticos de Chancay y descubrir
-            uno de los lugares más llamativos del norte chico.
+            Busca lugares turísticos, culturales y naturales para planificar tu
+            visita.
           </p>
         </div>
 
-        <div class="div-video-Detalle">
-          <h2></h2>
-          <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube.com/embed/hf0K16KKlMw?si=yx4WT7Q89aGkUQdM"
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-          ></iframe>
+        <div class="buscador">
+          <img src="icons/icono-buscar.png" alt="Buscar" />
+          <input type="text" placeholder="Buscar destino..." />
+        </div>
+      </section>
 
-          <p></p>
+      <!-- LISTA DE DESTINOS -->
+      <section class="lista-destinos" id="lista-destinos">
+        <h2>Destinos disponibles</h2>
+
+        <div class="grid-destinos">
+          <article class="destino-card">
+            <img src="img/castillo-chancay.png" alt="Castillo de Chancay" />
+
+            <div class="destino-contenido">
+              <h3>Castillo de Chancay</h3>
+              <p>
+                Un atractivo turístico con arquitectura medieval, miradores y
+                espacios históricos frente al mar.
+              </p>
+
+              <a href="#">Ver más</a>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <img src="img/hacienda-huando.png" alt="Hacienda Huando" />
+
+            <div class="destino-contenido">
+              <h3>Hacienda Huando</h3>
+              <p>
+                Lugar histórico reconocido por su arquitectura tradicional y su
+                relación con la producción agrícola local.
+              </p>
+
+              <a href="#">Ver más</a>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <img src="img/lomas-lachay.png" alt="Lomas de Lachay" />
+
+            <div class="destino-contenido">
+              <h3>Lomas de Lachay</h3>
+              <p>
+                Reserva natural ideal para caminar, respirar aire puro y
+                disfrutar paisajes verdes en temporada.
+              </p>
+
+              <a href="#">Ver más</a>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <img src="img/rupac.png" alt="Rupac" />
+
+            <div class="destino-contenido">
+              <h3>Rupac</h3>
+              <p>
+                Conocido como el Machu Picchu limeño, destaca por sus ruinas,
+                altura y vistas espectaculares.
+              </p>
+
+              <a href="#">Ver más</a>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <img src="img/centrohuaral.jpg" alt="Centro de Huaral" />
+
+            <div class="destino-contenido">
+              <h3>Centro de Huaral</h3>
+              <p>
+                Espacio urbano para conocer la cultura local, probar platos
+                típicos y recorrer sus principales calles.
+              </p>
+
+              <a href="#">Ver más</a>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <img src="img/ecotruly.jpg" alt="Eco Truly Park" />
+
+            <div class="destino-contenido">
+              <h3>Eco Truly Park</h3>
+              <p>
+                Comunidad ecológica con construcciones llamativas, espacios de
+                reflexión y conexión con la naturaleza.
+              </p>
+
+              <a href="#">Ver más</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <img
+            src="img/LOGO-BLANCO.png"
+            alt="Logo Ruta Dorada"
+            class="footer-logo"
+          />
+
+          <p>© 2026 Ruta Dorada. Todos los derechos reservados.</p>
+        </div>
+
+        <div class="footer-contacto">
+          <h4>Contáctanos</h4>
+
+          <div class="footer-item">
+            <img src="icons/icono-telefono.png" alt="Teléfono" />
+            <p>+51 987 432 123</p>
+          </div>
+
+          <div class="footer-item">
+            <img src="icons/icono-correo.png" alt="Correo" />
+            <p>info@rutadorada.com</p>
+          </div>
+
+          <div class="footer-item">
+            <img src="icons/icono-ubicacion.png" alt="Ubicación" />
+            <p>Huaral, Lima - Perú</p>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Legal</h4>
+
+          <a href="Documento/politicas de privacidad.pdf" target="_blank">
+            Política de Privacidad
+          </a>
+
+          <a href="Documento/terminos y condiciones.pdf" target="_blank">
+            Términos y Condiciones
+          </a>
+
+          <a href="Documento/Proteccion de Datos.pdf" target="_blank">
+            Protección de Datos
+          </a>
+        </div>
+
+        <div class="footer-social">
+          <h4>Síguenos</h4>
+
+          <div class="redes">
+            <a href="#" aria-label="Facebook">
+              <img src="icons/icono-facebook.png" alt="Facebook" />
+            </a>
+
+            <a href="#" aria-label="X">
+              <img src="icons/icono-x.png" alt="X" />
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <img src="icons/icono-instagram.png" alt="Instagram" />
+            </a>
+          </div>
         </div>
       </div>
-    </section>
-        <!-- PIE DE PAGINA -->
-        <section id="footer">
-          <footer class="footer">
-            <div class="footer-container">
-              <!-- Logo y nombre de sitio -->
-              <div class="footer-brand">
-                <img src="img/LOGO.png" alt="Logo" class="footer-logo" />
-                <p>Ruta Dorada</p>
-                <small>© 2026 Ruta Dorada. Todos los derechos reservados</small>
-              </div>
-    
-              <!-- Enlaces legales -->
-              <div class="footer-links">
-                <h4>Legal</h4>
-                <a href="/Documento/politicas de privacidad.pdf"
-                  >Política de Privacidad</a
-                >
-                <!-- Dentro de href llama a un documento pdf con la poltica-->
-                <a href="/Documento/terminos y condiciones.pdf"
-                  >Términos y Condiciones</a
-                >
-                <!-- Dentro de href llama a un documento pdf con los terminos y condiciones-->
-                <a href="/Documento/Proteccion de Datos.pdf">Protección de Datos</a>
-              </div>
-    
-              <!-- Redes sociales con íconos personalizados -->
-              <div class="footer-social">
-                <h4>Síguenos</h4>
-                <a href="#"
-                  ><img
-                    src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
-                    alt="Facebook"
-                    class="social-icon"
-                /></a>
-                <a href="#"
-                  ><img
-                    src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
-                    alt="Instagram"
-                    class="social-icon"
-                /></a>
-                <a href="#"
-                  ><img
-                    src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
-                    alt="LinkedIn"
-                    class="social-icon"
-                /></a>
-                <a href="#"
-                  ><img
-                    src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
-                    alt="Twitter"
-                    class="social-icon"
-                /></a>
-              </div>
-            </div>
-          </footer>
+    </footer>
+
+    <!-- SCRIPT PARA MENÚ HAMBURGUESA -->
+    <script src="menu-hamburguesa.js"></script>
   </body>
 </html>

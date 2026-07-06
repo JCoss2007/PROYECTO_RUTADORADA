@@ -1,99 +1,275 @@
-/*SECCION FORMULARIO*/
+/* ========================= */
+/* FUENTE */
+/* ========================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* ========================= */
+/* ENCABEZADO DE CONTACTO */
+/* ========================= */
+
+.contacto-hero {
+  background-color: #fbf5ec;
+  padding: 70px 85px 55px;
+  text-align: center;
+}
+
+.contacto-hero-texto h5 {
+  color: #ddb473;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.contacto-hero-texto h1 {
+  color: #123f24;
+  font-size: 44px;
+  margin-bottom: 15px;
+}
+
+.contacto-hero-texto p {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+}
+
+/* ========================= */
+/* SECCIÓN FORMULARIO */
+/* ========================= */
 
 .Seccion-Formulario {
-  background-color: #8deeee;
+  background-color: #ffffff;
+  padding: 55px 85px;
+}
 
-  padding: 40px;
-
-  border: 3px;
-
+.contacto-contenido {
   display: flex;
-
-  justify-content: center;
-
-  margin-bottom: 40px;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 55px;
 }
 
-.section-Detalle {
-  padding: 62px 40px; /* para que no lo tape el menú fijo */
-  background-color: rgba(251, 245, 236, 1);
-  width: 100%;
+/* ========================= */
+/* INFORMACIÓN DE CONTACTO */
+/* ========================= */
+
+.contacto-info {
+  width: 40%;
+  background-color: #fbf5ec;
+  border: 1px solid #ded8cf;
+  border-radius: 14px;
+  padding: 35px;
 }
+
+.contacto-info h2 {
+  color: #123f24;
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.contacto-info p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333333;
+  margin-bottom: 25px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.info-item img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.info-item h4 {
+  color: #123f24;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.info-item p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* ========================= */
+/* CAJA DEL FORMULARIO */
+/* ========================= */
 
 .div-gral-form {
-  background-color: #9b958d;
+  width: 60%;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 14px;
+  padding: 35px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
 
-  padding: 30px;
-
-  border: 2px solid #7e04f1;
-
-  border-radius: 10px;
-
-  width: 100%;
-
-  max-width: 500px;
+.formulario h2 {
+  color: #123f24;
+  font-size: 28px;
+  margin-bottom: 25px;
 }
 
 .campo {
-  background-color: #94f0d2;
-
-  padding: 15px;
-
-  border: 1px;
-
-  border-radius: 8px;
-
-  margin-bottom: 15px;
+  margin-bottom: 20px;
 }
 
 .formulario label {
   display: block;
-
   font-weight: 600;
-
   margin-bottom: 8px;
-
-  color: #7e04f1;
+  color: #123f24;
+  font-size: 14px;
 }
 
 .formulario input[type="text"],
-.formulario select {
+.formulario input[type="email"],
+.formulario select,
+.formulario textarea {
   width: 100%;
-
-  padding: 10px;
-
-  border: 1px;
-
-  border-radius: 5px;
-
+  padding: 12px 14px;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
   box-sizing: border-box;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #333333;
+  background-color: #ffffff;
 }
+
+.formulario input[type="text"]:focus,
+.formulario input[type="email"]:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+  outline: none;
+  border: 1px solid #19766b;
+}
+
+.formulario textarea {
+  resize: none;
+}
+
+/* ========================= */
+/* CHECKBOX Y RADIO */
+/* ========================= */
 
 .lista-checkbox,
 .lista-radio {
   list-style: none;
-
-  padding: 10px;
-
+  padding: 14px;
   margin: 0;
-
-  border: 1px solid #000000;
-
-  background-color: #c79cef;
-
+  border: 1px solid #ded8cf;
+  background-color: #fbf5ec;
   border-radius: 8px;
 }
 
-.formulario button {
-  background-color: #ef9d05;
+.lista-checkbox li,
+.lista-radio li {
+  margin-bottom: 10px;
+}
 
-  color: #000000;
+.lista-checkbox li:last-child,
+.lista-radio li:last-child {
+  margin-bottom: 0;
+}
 
-  border: 1.5px solid #1e04cb;
+.lista-checkbox label,
+.lista-radio label {
+  color: #333333;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+}
 
-  padding: 10px 20px;
+.lista-checkbox input,
+.lista-radio input {
+  accent-color: #123f24;
+}
 
+/* ========================= */
+/* BOTÓN */
+/* ========================= */
+
+.btn-enviar {
+  width: 100%;
+  background-color: #123f24;
+  color: #ffffff;
+  border: none;
+  padding: 14px 20px;
   cursor: pointer;
+  border-radius: 8px;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+}
 
-  border-radius: 5px;
+.btn-enviar:hover {
+  background-color: #0c2f1a;
+}
+
+/* ========================= */
+/* RESPONSIVE PARA PANTALLAS PEQUEÑAS */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .contacto-hero {
+    padding: 50px 24px 40px;
+  }
+
+  .contacto-hero-texto h1 {
+    font-size: 34px;
+  }
+
+  .contacto-hero-texto p {
+    font-size: 15px;
+  }
+
+  .Seccion-Formulario {
+    padding: 35px 24px;
+  }
+
+  .contacto-contenido {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .contacto-info,
+  .div-gral-form {
+    width: 100%;
+  }
+
+  .contacto-info {
+    padding: 28px;
+  }
+
+  .div-gral-form {
+    padding: 28px;
+  }
+
+  .contacto-info h2,
+  .formulario h2 {
+    font-size: 24px;
+  }
+
+  .info-item {
+    align-items: flex-start;
+  }
+
+  .formulario input[type="text"],
+  .formulario input[type="email"],
+  .formulario select,
+  .formulario textarea {
+    font-size: 13px;
+  }
 }

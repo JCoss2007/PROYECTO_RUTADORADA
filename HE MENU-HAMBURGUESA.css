@@ -1,0 +1,118 @@
+/* ========================= */
+/* BOTÓN HAMBURGUESA */
+/* ========================= */
+
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #123f24;
+}
+
+/* ========================= */
+/* RESPONSIVE: MENÚ HAMBURGUESA */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .top-header {
+    height: 72px;
+    padding: 0 26px;
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo img {
+    width: 150px;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 2.2rem;
+    color: #123f24;
+    margin-left: auto;
+    padding: 6px 0;
+    line-height: 1;
+  }
+
+  /* El nav ya no ocupa espacio al costado del logo */
+  .nav-menu {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+  }
+
+  .Menu-horizontal {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #ffffff;
+    border-top: 1px solid #eeeeee;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+    gap: 0;
+    padding: 0;
+    margin: 0;
+  }
+
+  .Menu-horizontal.active {
+    display: flex;
+  }
+
+  .Menu-horizontal li {
+    width: 100%;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .Menu-horizontal li a {
+    display: block;
+    padding: 16px 26px;
+    font-size: 15px;
+    color: #222222;
+    text-decoration: none;
+  }
+
+  .Menu-horizontal li a:hover {
+    color: #123f24;
+    background-color: #fbf5ec;
+  }
+
+  .Menu-horizontal li a.activo {
+    color: #123f24;
+    font-weight: bold;
+  }
+
+  .btn-cerrar-sesion {
+    width: calc(100% - 52px);
+    margin: 14px 26px;
+    height: 44px;
+  }
+  /* Menú vertical de Tours en móvil */
+  .Menu-vertical {
+    position: static;
+    width: 100%;
+    display: none;
+    box-shadow: none;
+    border: none;
+    background-color: #fbf5ec;
+    padding: 0;
+    margin: 0;
+  }
+
+  .item-tours:hover .Menu-vertical {
+    display: block;
+  }
+
+  .Menu-vertical li {
+    border-bottom: none;
+  }
+
+  .Menu-vertical li a {
+    padding: 13px 42px;
+    font-size: 14px;
+  }
+}
